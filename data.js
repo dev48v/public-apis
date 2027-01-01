@@ -516,7 +516,7 @@ const APIS = [
     auth:{t:"none"}, quota:"Free, no key — fair use",
     use:"All Pokémon data — the classic learning API.",
     ep:{m:"GET", u:"https://pokeapi.co/api/v2/pokemon/pikachu"},
-    docs:"https://pokeapi.co/docs/v2" },
+    docs:"https://pokeapi.co/v2" },
   { id:"catapi", n:"The Cat API", cat:"data", cc:null, tier:"freemium",
     auth:{t:"header", k:"x-api-key"}, quota:"Free: 10k req/month",
     use:"Random cat images, breeds and votes (dogs too — same API family).",
