@@ -114,6 +114,11 @@ const APIS = [
     docs:"https://api-docs.deepseek.com" },
 
   // ---------- Search & News ----------
+  { id:"thejobsapi", n:"The Jobs API", cat:"search", cc:"CA", tier:"freemium",
+    auth:{t:"none"}, quota:"Keyless demo: 500 US jobs refreshed daily. Full search requires an API key (14-day trial, then paid).",
+    use:"Build a job board or job alerts by filtering employer postings by title, city and country and linking directly to applications.",
+    ep:{m:"GET", u:"https://api.thejobsapi.com/v1/demo/jobs?limit=2"},
+    docs:"https://thejobsapi.com/docs" },
   { id:"brave", n:"Brave Search", cat:"search", cc:"US", tier:"freemium",
     auth:{t:"header", k:"X-Subscription-Token"}, quota:"Free: 2,000 queries/month",
     use:"Independent web search index — web, news, images by API.",
