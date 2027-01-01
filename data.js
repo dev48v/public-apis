@@ -143,7 +143,7 @@ const APIS = [
     auth:{t:"query"}, quota:"Free: 100 req/day",
     use:"Google-News-style article search JSON API.",
     ep:{m:"GET", u:"https://gnews.io/api/v4/search?q=ai&apikey=<YOUR_KEY>"},
-    docs:"https://gnews.io/docs/v4" },
+    docs:"https://gnews.io/docs" },
   { id:"wikipedia", n:"Wikipedia REST", cat:"search", cc:null, tier:"free",
     auth:{t:"none"}, quota:"Free — fair use",
     use:"Page summaries, search and content from Wikipedia.",
